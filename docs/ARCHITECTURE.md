@@ -141,6 +141,7 @@ VaultQuest deployments are boundary-driven by configuration:
 
 - [`docs/STATE_MODEL.md`](./STATE_MODEL.md) — contract, backend, and frontend state
   ownership and data model definitions.
+- [`docs/SOROBAN_CONTRACT_SPEC.md`](./SOROBAN_CONTRACT_SPEC.md) — Soroban contract specification, storage, and interfaces.
 - [`docs/env-inventory.md`](./env-inventory.md) — frontend and backend configuration
   boundaries.
 - [`backend/docs/ARCHITECTURE.md`](../backend/docs/ARCHITECTURE.md) — backend service layout
